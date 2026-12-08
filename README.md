@@ -26,3 +26,23 @@
 The Cryptex size override approach originates from [3SENN's recovery project](https://github.com/3SENN/iphone-stuck-in-recovery-full-storage). See the [original case discussion (#48)](https://github.com/3SENN/iphone-stuck-in-recovery-full-storage/issues/48) and [idevicerestore issue #734](https://github.com/libimobiledevice/idevicerestore/issues/734). Credit also goes to the libimobiledevice contributors. The device owner performed the tests and made the final decisions, with AI-assisted research, review and tooling development (ChatGPT, Gemini and Claude).
 
 This documentation release does not redistribute upstream code, patches, firmware, raw logs or experimental safety-gate scripts. Upstream licensing has not been independently verified. No new license is asserted over third-party material.
+## Research & Development Team
+
+This project was conducted through human-led collaboration with AI-assisted research, technical analysis, and code auditing.
+
+| Team Member | Role |
+|---|---|
+| Jay (659arsip) | Project Owner, Device Operator & Final Decision Maker |
+| Capi (ChatGPT — OpenAI) | R&D Lead, Recovery Strategy & Technical Analysis |
+| Mini (Gemini — Google) | Independent Quality Control & Risk Assessment |
+| Claude (Anthropic) | Source Code Auditor & Safety-Gate Development |
+
+### Acknowledgments
+
+Special thanks to 3SENN, the original Cryptex patch developer, and the libimobiledevice community for providing the technical foundation that made this recovery possible.
+
+All AI-assisted recommendations were subject to human review and approval.
+
+**One Team. One Mission. All Data Preserved.**
+
+Project completed on December 8, 2026.
